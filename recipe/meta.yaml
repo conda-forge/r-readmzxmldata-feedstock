@@ -3,7 +3,7 @@
 
 package:
   name: r-readmzxmldata
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7bc3f4ef57bd2f97a42a04ecb8b4a1e6bef9fe451a2c292f58333fae2808d040
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
